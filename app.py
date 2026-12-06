@@ -19,3 +19,9 @@ def divide(a, b):
 # Commande système non sécurisée
 def show_files():
     os.system("dir")
+
+
+
+# Test integration : nouvelle vulnerabilite
+def unsafe_hash(value):
+    return hashlib.sha1(value.encode()).hexdigest()
